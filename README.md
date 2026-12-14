@@ -102,7 +102,6 @@ directory are changed.
 - The mod only fixes names that are resolved through the ammo data table. UI
   labels that are not backed by that lookup are not changed.
 - Rows that already exist in the base table are never overwritten.
-- Intended for single-player / private use.
 
 ## Building from source
 
